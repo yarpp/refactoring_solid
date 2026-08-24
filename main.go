@@ -172,7 +172,7 @@ func (s *OrderService) CreateOrder(customer string, products []string, total flo
 	return nil
 }
 
-// ==================== Основная программа ====================
+// Основная программа
 
 func main() {
 	// Инициализация БД
